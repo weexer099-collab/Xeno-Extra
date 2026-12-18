@@ -6,6 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -o xeno-extra-source.zip
+      - run: sed -i 's/ClientCommandManager/ClientCommands/g' xeno-extra/src/main/java/dev/xenoextra/XenoExtraClient.java
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
